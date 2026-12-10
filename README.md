@@ -52,6 +52,12 @@ The project was completed by a three-person team. My individual contributions fo
 - Architecture: ARM64
 - Virtualization Platform: UTM
 
+## Project Documentation
+
+The following document contains my individual contributions (Tasks 3–6), including Linux commands, configuration screenshots, testing, and troubleshooting results.
+
+[View Project Documentation (PDF)](Linux-System-Administration-Tasks-3-6.pdf)
+
 ## Author
 Jackson McFarland
 
